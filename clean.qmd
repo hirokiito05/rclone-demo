@@ -15,7 +15,7 @@ os.chdir("/content/drive/MyDrive/rclone-demo")
 
 ```{python}
 # Import the clean function from src/ 
-from clean import clean_iris
+from utils import clean_iris
 ```
 
 ```{python}
